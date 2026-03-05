@@ -64,13 +64,12 @@ const Counter = ({ end, suffix, label, delay = 0 }: CounterProps) => {
 
 const About = () => {
   const skillCategories = [
-    { name: "Cloud Data Platforms", skills: portfolioData.skills.cloudDataPlatforms, level: 90 },
-    { name: "Data Engineering & Analytics", skills: portfolioData.skills.dataEngineeringAnalytics, level: 88 },
-    { name: "Data Lifecycle & Pipelines", skills: portfolioData.skills.dataLifecyclePipelines, level: 85 },
-    { name: "Big Data & Processing", skills: portfolioData.skills.bigDataProcessing, level: 87 },
-    { name: "Databases & Querying", skills: portfolioData.skills.databasesQuerying, level: 85 },
-    { name: "Data Reliability & Optimization", skills: portfolioData.skills.dataReliabilityOptimization, level: 88 },
-    { name: "Cloud Data Operations", skills: portfolioData.skills.cloudDataOperations, level: 86 },
+    { name: "Machine Learning & AI", skills: portfolioData.skills.machineLearningAI, level: 95 },
+    { name: "Frameworks & Libraries", skills: portfolioData.skills.frameworksLibraries, level: 92 },
+    { name: "MLOps & Production ML", skills: portfolioData.skills.mlOpsProduction, level: 90 },
+    { name: "API & Deployment", skills: portfolioData.skills.apiDeployment, level: 88 },
+    { name: "Cloud & Infrastructure", skills: portfolioData.skills.cloudInfrastructure, level: 85 },
+    { name: "Programming & Data", skills: portfolioData.skills.programmingData, level: 94 },
   ];
 
   return (
@@ -107,7 +106,7 @@ const About = () => {
               <div className="space-y-6">
                 <div>
                   <h3 className="text-2xl md:text-3xl font-display font-bold mb-4">
-                    Cloud Data Engineering <span className="text-gold-gradient">Specialist</span>
+                    AIML & Machine Learning <span className="text-gold-gradient">Specialist</span>
                   </h3>
                   <div className="w-16 h-1 bg-gradient-gold rounded-full mb-6" />
                 </div>
@@ -120,19 +119,19 @@ const About = () => {
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-gold-primary mt-2 flex-shrink-0" />
                     <p className="text-muted-foreground">
-                      <span className="text-gold-primary font-semibold">Cloud-Native Architecture:</span> Expertise in designing and implementing scalable data solutions on Microsoft Azure, leveraging modern cloud services for enterprise-grade workloads.
+                      <span className="text-gold-primary font-semibold">Production-Grade ML Systems:</span> Expertise in building and deploying end-to-end machine learning pipelines from feature engineering to real-time inference.
                     </p>
                   </div>
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-gold-primary mt-2 flex-shrink-0" />
                     <p className="text-muted-foreground">
-                      <span className="text-gold-primary font-semibold">ETL & Pipeline Engineering:</span> Proven track record in building robust ETL pipelines using Azure Data Factory, reducing batch processing time by 35% through optimized incremental loading strategies.
+                      <span className="text-gold-primary font-semibold">Automated Retraining & MLOps:</span> Proven track record in implementing MLflow-based experiment tracking and automated retraining workflows to ensure stable model performance.
                     </p>
                   </div>
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-gold-primary mt-2 flex-shrink-0" />
                     <p className="text-muted-foreground">
-                      <span className="text-gold-primary font-semibold">Data Quality & Optimization:</span> Implemented comprehensive data validation and failure-handling mechanisms, reducing data defects by 40% and improving overall pipeline reliability.
+                      <span className="text-gold-primary font-semibold">Model Optimization & Drift Detection:</span> Specialized in hyperparameter tuning and drift detection, reducing false-positive alerts by 12% and improving prediction accuracy.
                     </p>
                   </div>
                 </div>
@@ -145,23 +144,23 @@ const About = () => {
                   <ul className="space-y-3 text-muted-foreground">
                     <li className="flex items-start gap-2">
                       <span className="text-gold-primary mt-1">▸</span>
-                      <span>Reduced batch processing time by <strong className="text-foreground">~35%</strong> through optimized data pipelines</span>
+                      <span>Improved recall on high-risk segments by <strong className="text-foreground">19%</strong></span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-gold-primary mt-1">▸</span>
-                      <span>Improved query performance by <strong className="text-foreground">~30%</strong> using Spark SQL transformations</span>
+                      <span>Reduced forecasting RMSE by <strong className="text-foreground">21%</strong> through performance tuning</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-gold-primary mt-1">▸</span>
-                      <span>Decreased data defects by <strong className="text-foreground">~40%</strong> with quality validation</span>
+                      <span>Lowered response latency by <strong className="text-foreground">60%</strong> with containerized services</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-gold-primary mt-1">▸</span>
-                      <span>Reduced grading turnaround by <strong className="text-foreground">~30%</strong> in academic role</span>
+                      <span>Increased processing throughput by <strong className="text-foreground">35%</strong> using automation</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-gold-primary mt-1">▸</span>
-                      <span>Managed lakehouse architecture supporting <strong className="text-foreground">500GB+</strong> datasets</span>
+                      <span>Managed daily batch inference for <strong className="text-foreground">500K+</strong> records</span>
                     </li>
                   </ul>
                 </div>
@@ -171,19 +170,19 @@ const About = () => {
                   <ul className="space-y-2 text-muted-foreground">
                     <li className="flex items-center gap-2">
                       <span className="text-gold-primary">•</span>
-                      <span>Graduate Research in AI/ML & DeepFake Detection</span>
+                      <span>Real-Time Model Inference & Serving Systems</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <span className="text-gold-primary">•</span>
-                      <span>Advanced Analytics Engineering</span>
+                      <span>Distributed Deep Learning Training</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <span className="text-gold-primary">•</span>
-                      <span>Cloud Data Platform Optimization</span>
+                      <span>MLOps Lifecycle & CI/CD for Machine Learning</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <span className="text-gold-primary">•</span>
-                      <span>Scalable Lakehouse Architecture</span>
+                      <span>Explainable AI & Prediction Transparency</span>
                     </li>
                   </ul>
                 </div>

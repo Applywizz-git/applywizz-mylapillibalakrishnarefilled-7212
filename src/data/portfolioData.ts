@@ -1,103 +1,108 @@
 export const portfolioData = {
   personal: {
-    name: "Sirisha Mandha",
-    title: "Data Engineer",
-    location: "Richmond, VA",
-    phone: "+1 (571) 207-9226",
-    email: "sirishamandha0@gmail.com",
-    linkedin: "https://www.linkedin.com/in/sirisha-m-098a9823a/",
+    name: "Balakrishna Mylapilli",
+    title: "AIML Engineer",
+    location: "West Palm Beach, FL",
+    phone: "+1 (561) 908-4752",
+    email: "mylapilli0106.careers@gmail.com",
+    linkedin: "https://www.linkedin.com/in/balakrishna-mylapilli/",
     profileImage: "/profile.jpg",
-    summary: "Data Engineer with 2+ years of experience designing and delivering cloud-based data pipelines and analytics platforms on Microsoft Azure for enterprise workloads. Hands-on expertise in Azure Data Factory, Azure Synapse Analytics, Azure Databricks, Delta Lake, and Azure Data Lake Storage Gen2, supporting end-to-end ETL, batch processing, and scalable lakehouse architectures. Strong collaborator who translates business and analytics requirements into optimized SQL-based datasets, improving data quality, performance, and accessibility for reporting and decision-making."
+    summary: "AIML Engineer with 4+ years of industry experience building and deploying production-grade machine learning systems, designing end-to-end pipelines from data preprocessing and feature engineering to model training, evaluation, and real-time inference. Hands-on expertise in Scikit-learn, XGBoost, TensorFlow, MLflow, and Azure Machine Learning, delivering measurable improvements including up to 19% recall lift and 21% RMSE reduction across classification and forecasting models."
   },
 
   stats: [
-    { value: 2, suffix: "+", label: "Years Experience" },
-    { value: 500, suffix: "GB+", label: "Data Processed" },
-    { value: 35, suffix: "%", label: "Efficiency Gain" },
-    { value: 40, suffix: "%", label: "Defects Reduced" }
+    { value: 4, suffix: "+", label: "Years Experience" },
+    { value: 19, suffix: "%", label: "Recall Lift" },
+    { value: 21, suffix: "%", label: "RMSE Reduction" },
+    { value: 60, suffix: "%", label: "Latency Reduction" }
   ],
 
   skills: {
-    cloudDataPlatforms: [
-      "Azure Data Factory",
-      "Azure Synapse Analytics (Serverless & Dedicated SQL Pools)",
-      "Azure Databricks",
-      "Azure Data Lake Storage Gen2",
-      "Azure SQL Database",
-      "Azure SQL Data Warehouse"
+    machineLearningAI: [
+      "Applied Machine Learning",
+      "Predictive Modeling",
+      "Classification & Regression",
+      "Time Series Forecasting",
+      "Anomaly Detection",
+      "Feature Engineering",
+      "Model Optimization",
+      "Hyperparameter Tuning",
+      "Cross-Validation",
+      "Model Evaluation (ROC-AUC, F1-Score)"
     ],
-    dataEngineeringAnalytics: [
-      "Data Engineering",
-      "Data Pipeline Engineering",
-      "ETL",
-      "ELT",
-      "Batch Data Processing",
-      "Lakehouse Architecture",
-      "Analytics Engineering",
-      "Business Intelligence Enablement",
-      "Data Modeling",
-      "Semantic Layer Design"
+    frameworksLibraries: [
+      "Scikit-learn",
+      "XGBoost",
+      "TensorFlow",
+      "PyTorch",
+      "Pandas",
+      "NumPy"
     ],
-    dataLifecyclePipelines: [
-      "Data Ingestion",
-      "Data Transformation",
-      "Data Loading",
-      "Data Orchestration",
-      "Incremental Data Loads",
-      "Pipeline Monitoring"
+    mlOpsProduction: [
+      "MLOps",
+      "MLflow",
+      "Model Versioning",
+      "Experiment Tracking",
+      "Model Deployment",
+      "Model Monitoring",
+      "Drift Detection",
+      "Automated Retraining Pipelines",
+      "CI/CD for ML"
     ],
-    bigDataProcessing: [
-      "Delta Lake",
-      "Spark SQL"
+    apiDeployment: [
+      "REST APIs",
+      "FastAPI",
+      "Docker",
+      "Containerized Deployment",
+      "Real-Time Inference",
+      "Batch Inference"
     ],
-    databasesQuerying: [
+    cloudInfrastructure: [
+      "Azure Machine Learning",
+      "Cloud-Based ML Infrastructure",
+      "Scalable ML Systems",
+      "Distributed Model Training"
+    ],
+    programmingData: [
+      "Python",
       "SQL",
-      "PostgreSQL",
-      "SQL Server"
-    ],
-    dataReliabilityOptimization: [
-      "Data Quality Validation",
-      "Pipeline Optimization",
-      "Performance Tuning",
-      "Failure Handling",
-      "Cost Aware Data Processing"
-    ],
-    cloudDataOperations: [
-      "Cloud Data Integration",
-      "Secure Data Access (RBAC)"
+      "Data Preprocessing",
+      "Data Validation",
+      "Feature Engineering Pipelines"
     ]
   },
 
   experience: [
     {
-      title: "Graduate Research Assistant",
-      company: "Virginia Commonwealth University",
+      title: "AIML Engineer",
+      company: "EasyBee AI",
       period: "Jan 2025 – Present",
-      location: "Richmond, VA",
+      location: "USA (Remote)",
       responsibilities: [
-        "Support AI/ML lab sessions for 40+ graduate students per semester",
-        "Streamlined grading workflows → reduced turnaround by ~30%",
-        "DeepFake detection research using MRI scan data",
-        "Model performance analysis and uncertainty quantification",
-        "Research documentation and reproducibility improvements",
-        "Dataset and experiment artifact organization → reduced iteration rework by ~20%"
+        "Designed customer risk scoring models using XGBoost, improving ROC-AUC from 0.81 to 0.93",
+        "Built end-to-end ML pipelines in Python and SQL, increasing model precision by 16%",
+        "Led hyperparameter tuning with MLflow, stabilizing F1-score variance below 4%",
+        "Deployed containerized services via Docker and FastAPI, reducing latency by 60%",
+        "Implemented drift detection, decreasing false-positive alerts by 12%",
+        "Optimized Azure ML compute environments, reducing training time by 28%",
+        "Recalibrated classification thresholds to improve approval conversion rates",
+        "Conducted error analysis to isolate misclassification, improving recall by 14%"
       ]
     },
     {
-      title: "Cloud Data Engineer",
-      company: "DataEconomy Pvt. Ltd.",
-      period: "Jul 2022 – Jul 2024",
-      location: "Hyderabad, India",
+      title: "Machine Learning Engineer",
+      company: "ONGRID",
+      period: "Aug 2019 – Nov 2022",
+      location: "India",
       responsibilities: [
-        "Built ETL pipelines using Azure Data Factory",
-        "Sources: Azure SQL Database, SharePoint, Smartsheet",
-        "Incremental ingestion to ADLS Gen2 → reduced batch time ~35%",
-        "Data transformation using Databricks Spark SQL",
-        "Built Delta Lake lakehouse → 500GB+ historical datasets",
-        "Synapse external tables + SQL views semantic layer",
-        "SQL optimization → reports reduced from minutes to seconds",
-        "Business data model translation → reduced rework ~25%",
-        "Data quality + failure handling → reduced defects ~40%"
+        "Developed classification models, increasing processing throughput by 35%",
+        "Designed regression-based forecasting, improving planning accuracy by 18%",
+        "Engineered anomaly detection algorithms, lowering manual workload by 22%",
+        "Integrated batch inference pipelines for 500K+ daily records",
+        "Applied feature selection, decreasing model training time by 25%",
+        "Executed A/B performance validation prior to production deployment",
+        "Automated evaluation metric reporting dashboards for ROC-AUC and drift",
+        "Aligned predictive outputs with regulatory requirements, reducing exception rates"
       ]
     }
   ],
@@ -105,65 +110,75 @@ export const portfolioData = {
   projects: [
     {
       id: 1,
-      title: "Cloud Analytics Enablement",
-      description: "Configured Synapse Serverless SQL to query curated ADLS datasets. Created SQL transformation models and analytical schemas. Enabled self-service analytics and faster reporting cycles.",
-      tags: ["Azure Synapse", "ADLS", "SQL", "Analytics"],
-      imageTheme: "Enterprise analytics dashboard, data lake visualization, Azure architecture diagrams"
+      title: "Production-Grade Customer Churn Prediction Engine",
+      description: "End-to-end churn prediction system with MLflow experimentation and FastAPI batch inference pipelines.",
+      details: [
+        "Developed a production-ready churn prediction model using Scikit-learn and XGBoost, performing feature engineering and stratified cross-validation to improve recall by 19% on high-risk customer segments while maintaining precision stability.",
+        "Architected an MLflow-based experimentation workflow to manage hyperparameter tuning, model comparison, and version control, reducing evaluation cycle time by 35% across iterative model refinement phases.",
+        "Implemented batch inference pipelines using Python and FastAPI to generate weekly churn risk scores, enabling marketing stakeholders to improve retention targeting accuracy and prioritize high-value accounts."
+      ],
+      tags: ["Scikit-learn", "XGBoost", "MLflow", "FastAPI"],
+      imageTheme: "Churn prediction dashboard, customer risk analysis, machine learning workflow"
     },
     {
       id: 2,
-      title: "Cloud Data Quality & Integration",
-      description: "Improved master data reliability using PostgreSQL and Azure SQL. Implemented SQL validation rules. Optimized master data query structures.",
-      tags: ["PostgreSQL", "Azure SQL", "Data Quality", "ETL"],
-      imageTheme: "Data quality dashboards, database schema visuals, pipeline monitoring UI"
+      title: "Scalable Time-Series Demand Forecasting System",
+      description: "TensorFlow and PyTorch-based forecasting with automated retraining and drift monitoring.",
+      details: [
+        "Built TensorFlow and PyTorch-based time-series forecasting models using rolling window feature generation and normalized input sequences, reducing RMSE by 21% compared to baseline regression approaches.",
+        "Engineered automated retraining scripts in Python to refresh model weights with updated weekly datasets, stabilizing forecast variance and improving planning consistency across seasonal demand cycles.",
+        "Designed performance monitoring checks to track forecast drift using validation error thresholds, collaborating with operations teams to recalibrate inventory triggers and reduce stockout risk by 14%."
+      ],
+      tags: ["TensorFlow", "PyTorch", "TimeSeries", "MLOps"],
+      imageTheme: "Demand forecasting graphs, time-series data visualization, supply chain analytics"
     }
   ],
 
   education: [
     {
-      degree: "Master of Computer Science",
-      institution: "Virginia Commonwealth University",
-      period: "Aug 2024 – Dec 2025",
-      location: "Richmond, VA"
+      degree: "Master in Computer Science",
+      institution: "Florida Atlantic University",
+      period: "Jan 2023 – Dec 2024",
+      location: "Boca Raton, FL"
     },
     {
-      degree: "Bachelor of Technology",
-      institution: "MIC College of Technology",
-      period: "2022",
-      location: "Andhra Pradesh, India"
+      degree: "Bachelor in Computer Science & Engineering",
+      institution: "Avanthi Institute of Engineering & Technology",
+      period: "Jun 2017 – Aug 2021",
+      location: "India"
     }
   ],
 
   certifications: [
     {
-      name: "AZ-104 Azure Administrator Associate",
-      issuer: "Microsoft",
+      name: "Quantitative Research Virtual Experience",
+      issuer: "J.P. Morgan Chase - Forage",
+      icon: "trending-up"
+    },
+    {
+      name: "Machine Learning Specialization",
+      issuer: "Coursera",
+      icon: "brain"
+    },
+    {
+      name: "Deep Learning Specialization",
+      issuer: "Coursera",
+      icon: "layers"
+    },
+    {
+      name: "ML Engineering for Production (MLOps)",
+      issuer: "Coursera",
+      icon: "settings"
+    },
+    {
+      name: "Azure ML Engineer Professional",
+      issuer: "Coursera",
       icon: "cloud"
     },
     {
-      name: "AZ-900 Azure Fundamentals",
-      issuer: "Microsoft",
-      icon: "award"
-    },
-    {
-      name: "Data Engineering on Microsoft Azure",
+      name: "Practical Time Series Analysis",
       issuer: "Coursera",
-      icon: "database"
-    },
-    {
-      name: "Building Batch Data Pipelines on Azure",
-      issuer: "Coursera",
-      icon: "workflow"
-    },
-    {
-      name: "Modern Data Warehousing with Azure Synapse",
-      issuer: "Coursera",
-      icon: "warehouse"
-    },
-    {
-      name: "Big Data Analysis with Spark and SQL",
-      issuer: "Coursera",
-      icon: "flame"
+      icon: "activity"
     }
   ],
 

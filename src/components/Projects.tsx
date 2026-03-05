@@ -18,7 +18,7 @@ const Projects = () => {
     <section id="projects" className="section-padding relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute bottom-0 left-1/2 w-[800px] h-[400px] bg-gold-glow/5 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2" />
-      
+
       <div className="container-custom relative z-10">
         {/* Section Header */}
         <motion.div
@@ -76,15 +76,15 @@ const Projects = () => {
                 <div className="glass-card overflow-hidden group cursor-pointer mx-2">
                   {/* Project Image */}
                   <div className="relative h-48 md:h-64 overflow-hidden">
-                    <img 
+                    <img
                       src={projectImages[index % projectImages.length]}
                       alt={project.title}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
-                    
+
                     {/* Overlay gradient */}
                     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-60" />
-                    
+
                     {/* Project number badge */}
                     <div className="absolute top-4 left-4 w-10 h-10 rounded-xl bg-gold-primary/20 backdrop-blur-sm flex items-center justify-center border border-gold-primary/30">
                       <span className="text-lg font-display font-bold text-gold-champagne">
@@ -103,13 +103,21 @@ const Projects = () => {
 
                   {/* Project Content */}
                   <div className="p-6 md:p-8">
-                    <h3 className="text-xl md:text-2xl font-display font-semibold mb-3 text-foreground group-hover:text-gold-gradient transition-all">
+                    <h3 className="text-xl md:text-2xl font-display font-semibold mb-4 text-foreground group-hover:text-gold-gradient transition-all">
                       {project.title}
                     </h3>
-                    
-                    <p className="text-muted-foreground mb-4 line-clamp-3">
-                      {project.description}
-                    </p>
+
+                    {/* Bullet Points */}
+                    {'details' in project && (project as any).details && (
+                      <ul className="space-y-3 mb-4">
+                        {((project as any).details as string[]).map((detail: string, i: number) => (
+                          <li key={i} className="flex items-start gap-3 text-sm text-muted-foreground">
+                            <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-gold-primary flex-shrink-0" />
+                            <span>{detail}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
 
                     {/* Tags */}
                     <div className="flex flex-wrap gap-2 mb-4">
@@ -121,12 +129,6 @@ const Projects = () => {
                           {tag}
                         </span>
                       ))}
-                    </div>
-
-                    {/* Link */}
-                    <div className="flex items-center gap-2 text-gold-primary text-sm font-medium group/link">
-                      <span>Learn More</span>
-                      <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
                     </div>
                   </div>
                 </div>

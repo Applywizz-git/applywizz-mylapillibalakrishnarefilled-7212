@@ -7,7 +7,7 @@ const Education = () => {
     <section id="education" className="section-padding relative overflow-hidden bg-secondary/30">
       {/* Background decoration */}
       <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-gold-glow/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
-      
+
       <div className="container-custom relative z-10">
         {/* Section Header */}
         <motion.div
@@ -49,7 +49,7 @@ const Education = () => {
                   <p className="text-lg text-gold-primary font-medium mt-1">
                     {edu.institution}
                   </p>
-                  
+
                   <div className="flex flex-wrap gap-4 mt-3 text-sm text-muted-foreground">
                     <div className="flex items-center gap-1.5">
                       <Calendar className="w-4 h-4 text-gold-primary/70" />
@@ -85,18 +85,18 @@ const Education = () => {
           <div className="flex items-center gap-4">
             <div className="text-center">
               <div className="w-12 h-12 rounded-full bg-gold-primary/20 flex items-center justify-center mx-auto mb-2">
-                <span className="text-lg font-display font-bold text-gold-primary">B.Tech</span>
+                <span className="text-lg font-display font-bold text-gold-primary">B.S.</span>
               </div>
-              <p className="text-xs text-muted-foreground">2022</p>
+              <p className="text-xs text-muted-foreground">2021</p>
             </div>
-            
+
             <div className="w-24 md:w-32 h-[2px] bg-gradient-to-r from-gold-primary/50 via-gold-primary to-gold-primary/50" />
-            
+
             <div className="text-center">
               <div className="w-12 h-12 rounded-full bg-gold-primary flex items-center justify-center mx-auto mb-2">
                 <span className="text-lg font-display font-bold text-background">M.S.</span>
               </div>
-              <p className="text-xs text-muted-foreground">2024-25</p>
+              <p className="text-xs text-muted-foreground">2024</p>
             </div>
           </div>
         </motion.div>

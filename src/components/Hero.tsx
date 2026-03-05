@@ -40,8 +40,8 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-4 leading-tight"
             >
-              <span className="text-foreground">Transforming Data into </span>
-              <span className="text-gold-gradient">Actionable Insights</span>
+              <span className="text-foreground">Building Scalable </span>
+              <span className="text-gold-gradient">AI/ML Systems</span>
             </motion.h2>
 
             {/* Subtitle */}
@@ -52,8 +52,8 @@ const Hero = () => {
               className="mb-6"
             >
               <p className="text-lg md:text-xl text-muted-foreground">
-                <span>Using Modern Analytics • </span>
-                <span className="text-gold-primary font-semibold">Azure Data Engineering</span>
+                <span>Deep Learning • </span>
+                <span className="text-gold-primary font-semibold">MLOps • Predictive Modeling</span>
               </p>
             </motion.div>
 
@@ -64,7 +64,7 @@ const Hero = () => {
               transition={{ delay: 0.8 }}
               className="text-base md:text-lg text-muted-foreground leading-relaxed mb-8"
             >
-              Results-driven <span className="text-gold-primary font-semibold">{portfolioData.personal.title}</span> specializing in ETL pipelines, cloud analytics, and scalable lakehouse architectures with 2+ years of experience.
+              Results-driven <span className="text-gold-primary font-semibold">{portfolioData.personal.title}</span> specializing in production-grade machine learning, automated retraining pipelines, and real-time inference with 4+ years of industry experience.
             </motion.p>
 
             {/* Social Connection Buttons */}

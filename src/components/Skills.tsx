@@ -6,29 +6,28 @@ import {
   Flame,
   Server,
   Shield,
-  Settings
+  Settings,
+  Brain
 } from 'lucide-react';
 import { portfolioData } from '@/data/portfolioData';
 
 const skillIcons: Record<string, React.ReactNode> = {
-  'Cloud Data Platforms': <Cloud className="w-6 h-6" />,
-  'Data Engineering & Analytics': <Workflow className="w-6 h-6" />,
-  'Data Lifecycle & Pipelines': <Settings className="w-6 h-6" />,
-  'Big Data & Processing': <Flame className="w-6 h-6" />,
-  'Databases & Querying': <Database className="w-6 h-6" />,
-  'Data Reliability & Optimization': <Shield className="w-6 h-6" />,
-  'Cloud Data Operations': <Server className="w-6 h-6" />
+  'Machine Learning & AI': <Brain className="w-6 h-6" />,
+  'Frameworks & Libraries': <Workflow className="w-6 h-6" />,
+  'MLOps & Production ML': <Settings className="w-6 h-6" />,
+  'API & Deployment': <Server className="w-6 h-6" />,
+  'Cloud & Infrastructure': <Cloud className="w-6 h-6" />,
+  'Programming & Data': <Database className="w-6 h-6" />
 };
 
 const Skills = () => {
   const skillSections = [
-    { name: 'Cloud Data Platforms', skills: portfolioData.skills.cloudDataPlatforms },
-    { name: 'Data Engineering & Analytics', skills: portfolioData.skills.dataEngineeringAnalytics },
-    { name: 'Data Lifecycle & Pipelines', skills: portfolioData.skills.dataLifecyclePipelines },
-    { name: 'Big Data & Processing', skills: portfolioData.skills.bigDataProcessing },
-    { name: 'Databases & Querying', skills: portfolioData.skills.databasesQuerying },
-    { name: 'Data Reliability & Optimization', skills: portfolioData.skills.dataReliabilityOptimization },
-    { name: 'Cloud Data Operations', skills: portfolioData.skills.cloudDataOperations }
+    { name: 'Machine Learning & AI', skills: portfolioData.skills.machineLearningAI },
+    { name: 'Frameworks & Libraries', skills: portfolioData.skills.frameworksLibraries },
+    { name: 'MLOps & Production ML', skills: portfolioData.skills.mlOpsProduction },
+    { name: 'API & Deployment', skills: portfolioData.skills.apiDeployment },
+    { name: 'Cloud & Infrastructure', skills: portfolioData.skills.cloudInfrastructure },
+    { name: 'Programming & Data', skills: portfolioData.skills.programmingData }
   ];
 
   const containerVariants = {
